@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model weights (large binary files)
+*.pth
+*.pt
+
+# TensorBoard logs
+runs/
+
+# Dataset (not included in repo)
+accidents/
+
+# OS
+.DS_Store
