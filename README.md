@@ -1,4 +1,4 @@
-# Accident Severity Classification
+# Accident Severity Classification 
 
 A deep-learning image classification pipeline that classifies traffic accident images into three severity levels — **normal**, **moderate**, and **severe** — using custom-trained and transfer-learning CNNs.
 
